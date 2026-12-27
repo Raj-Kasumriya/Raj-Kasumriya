@@ -29,4 +29,4 @@ blood donor search.
 - Software engineering fundamentals
 
 ## Connect With Me
-- LinkedIn: [My Profile](YOUR_LINKEDIN_URL)
+- LinkedIn: [My Profile](https://www.linkedin.com/in/raj-kasumriya-87589b458/)
